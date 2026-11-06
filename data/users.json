@@ -1,0 +1,16 @@
+{
+  "users": [
+    {
+      "user_id": "u_anika",
+      "name": "Anika Rao",
+      "role": "Mechanical Engineer",
+      "groups": ["general"]
+    },
+    {
+      "user_id": "u_rahul",
+      "name": "Rahul Menon",
+      "role": "Payload Systems Lead",
+      "groups": ["general", "restricted"]
+    }
+  ]
+}
